@@ -3,4 +3,10 @@ VoltageOS 17 - Nothing Phone (3a) (asteroids)
 Maintainer: fruitzail
 ====================
 
+2026-12-01 (2019):
+- Fix Nothing Camera HAL capture crash by shipping and relinking vendor.qti.hardware.camera.postproc@1.0-nothing.so
+- Enable Codec2 DMABUF heaps and align SurfaceFlinger blur/triple-buffer properties
+- Clean up duplicate and dead device properties
+
+2026-12-01 (Initial):
 - Initial VoltageOS 17 bringup for Nothing Phone (3a) (asteroids)
